@@ -31,7 +31,7 @@ Check out my personal portfolio:
 
 **Cloud Engineering • Cybersecurity Enthusiast • DevOps Learner**
 
-I'm a final-year **Computer Science Engineering** student exploring the intersection of **cloud platforms**, **Web Development**, **system security**. Skilled at architecting robust, scalable, and secure solutions—especially on **AWS**, Developing Applications, etc.
+I'm a final-year **Computer Science Engineering** student exploring the intersection of **cloud platforms**, **Web Development**, **DevOps and security**. Skilled at architecting robust, scalable, and secure solutions—especially on **AWS, Azure, GCP**, Developing Applications, etc.
 
 - ☁️ Focused on **AWS** cloud infrastructure, automation, and DevOps
 - 🌐 Building **Web Applications** with Python, React, Javascript and more
@@ -46,6 +46,7 @@ I'm a final-year **Computer Science Engineering** student exploring the intersec
 ### ☁️ Cloud Platforms
 <p>
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microsoft_Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white" />
   <img src="https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
 </p>
 
@@ -70,8 +71,9 @@ I'm a final-year **Computer Science Engineering** student exploring the intersec
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
   <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
 </p>
 
 ---
@@ -79,38 +81,48 @@ I'm a final-year **Computer Science Engineering** student exploring the intersec
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=harshnilve28&show_icons=true&theme=radical&hide_border=true&border_radius=10" height="180" alt="Harsh's GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=harshnilve28&show_icons=true&theme=radical&hide_border=true&border_radius=10&count_private=true" height="180" alt="Harsh's GitHub stats"/>
+  &nbsp;
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshnilve28&layout=compact&theme=radical&hide_border=true&border_radius=10" height="180" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=harshnilve28&theme=radical&hide_border=true&border_radius=10" height="180" alt="GitHub Streak"/>
 </p>
 
 ---
 
-
 ## 📌 Featured Projects
 
-<div align="center">
+### 💼 Resume Parsing Tool
+> Intelligent resume parser that extracts structured data (skills, experience, education) from uploaded PDF/DOCX resumes using NLP techniques.
+
+<p>
+  <a href="https://github.com/harshnilve28/Resume-Parsing">
+    <img src="https://img.shields.io/badge/View%20Project-Resume%20Parser-6e5494?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+
+---
+
+### 💰 AWS Expense Tracker
+> Cloud expense tracking website with EC2-hosted frontend, AWS Lambda backend, S3 presigned URLs, and DynamoDB for secure financial management.
+
+<p>
   <a href="https://github.com/harshnilve28/AWS-Expense-Tracker">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=harshnilve28&repo=AWS-Expense-Tracker&theme=radical&hide_border=true&border_radius=10&v=2" />
-
+    <img src="https://img.shields.io/badge/View%20Project-AWS%20Expense%20Tracker-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
   </a>
-  <a href="https://github.com/harshnilve28/Auto-Caption-Generator-for-Videos">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=harshnilve28&repo=Auto-Caption-Generator-for-Videos&theme=radical&hide_border=true&border_radius=10" />
-  </a>
-</div>
+</p>
 
-- **💰 AWS Expense Tracker:**  
-  Cloud expense tracking Website with EC2-hosted frontend, AWS Lambda backend, S3 presigned URLs, and DynamoDB for secure financial management.
-
-- **🎥 Auto-Caption Generator:**  
-  Serverless workflow using AWS Lambda, Amazon Transcribe, and S3 to convert videos to captioned versions.
 
 ---
 
 ## 🎯 Currently Exploring
 - Cloud Security Automation  
 - Advanced AWS Architectures  
-- React.js Development
-- DevOps Best Practices
+- Security
+- DevOps Best Practices (Jenkins CI/CD · Kubernetes Orchestration)
 
 
 ---
@@ -118,18 +130,16 @@ I'm a final-year **Computer Science Engineering** student exploring the intersec
 ## 📊 Weekly Development Breakdown
 
 <!--START_SECTION:waka-->
-- AWS 4 hrs 15 mins ████████░░░░░░░░░░░░░ 35.2%
-- Python 3 hrs 30 mins ███████░░░░░░░░░░░░░░ 29.1%
-- JavaScript 2 hrs 45 mins █████░░░░░░░░░░░░░░░░ 22.8%
-- React 1 hr 30 mins ███░░░░░░░░░░░░░░░░░░ 12.9%
-
-text
+- AWS        4 hrs 15 mins  ████████░░░░░░░░░░░░░  35.2%
+- Python     3 hrs 30 mins  ███████░░░░░░░░░░░░░░░  29.1%
+- JavaScript 2 hrs 45 mins  █████░░░░░░░░░░░░░░░░░  22.8%
+- React      1 hr  30 mins  ███░░░░░░░░░░░░░░░░░░░  12.9%
 <!--END_SECTION:waka-->
 
 ## 🤝 Let's Connect!
 
 I'm always interested in collaborating on **cloud, security, or automation projects**.  
-Reach out on [LinkedIn](https://www.linkedin.com/in/harsh-nilve)
+Reach out on [LinkedIn](https://www.linkedin.com/in/harsh-nilve-b0a6952a8/)  
 Let's create something impactful together!
 
 ---
