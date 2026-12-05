@@ -48,19 +48,21 @@ status:    Learning Terraform + Kubernetes
 
 ---
 
-## 🔄 How I Ship
+## 🖥️ `docker ps` — What's Running
 
-```mermaid
-flowchart LR
-    A[💻 Code] --> B[📦 Git]
-    B --> C[⚙️ Jenkins]
-    C --> D[🐳 Docker Build]
-    D --> E[🗄️ Azure Container Registry]
-    E --> F[🚀 Deploy to VM]
-    F --> G[📈 Log Analytics]
-    G --> H[🔔 Alerts]
-    C -.-> S[🛡️ DAST / ZAP]
-    F -.-> K[🔑 Key Vault]
+```bash
+$ docker ps --format "table {{.Names}}\t{{.Status}}\t{{.Ports}}"
+
+NAMES                 STATUS              FOCUS
+azure-infra           Up 9 months         production SaaS
+jenkins-cicd          Up (healthy)        build + ACR push
+secrets-keyvault      Up (healthy)        secrets management
+cis-hardening         Up (healthy)        CIS Controls
+dast-zap              Up (healthy)        OWASP ZAP scans
+log-analytics         Up (healthy)        monitoring + alerts
+pg-backup-dr          Up (healthy)        Azure Blob + AWS S3
+cost-optimizer        Up (healthy)        audits + VM scheduling
+terraform-k8s         Starting...         learning
 ```
 
 ---
