@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=750&lines=Hi+there%2C+I'm+Harsh+Nilve;Cloud+%7C+Cybersecurity+%7C+DevOps;Passionate+about+AWS%2C+Security%2C+Automation;Building+and+Securing+Scalable+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=750&lines=Hi+there%2C+I'm+Harsh+Nilve;Cloud+%7C+Cybersecurity+%7C+DevOps;Passionate+about+Azure%2C+AWS%2C+Security%2C+Automation;Building+and+Securing+Scalable+Systems" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -27,17 +27,20 @@ Check out my personal portfolio:
 
 ## 🚀 About Me
 
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"/>
+<a href="https://harshnilve28.github.io/harshportfolio/lily/">
+  <img align="right" alt="Lily point-lines (click for the interactive version)" width="400" src="assets/lily.gif"/>
+</a>
 
-**Cloud Engineering • Cybersecurity Enthusiast • DevOps Learner**
+**DevOps Engineer • Cloud • Cybersecurity**
 
-I'm a final-year **Computer Science Engineering** student exploring the intersection of **cloud platforms**, **Web Development**, **DevOps and security**. Skilled at architecting robust, scalable, and secure solutions—especially on **AWS, Azure, GCP**, Developing Applications, etc.
+I'm a **DevOps Engineer** at ZeepleWork and a final-year **BTech IT (Cloud Technology & Information Security)** student. I own **Azure** infrastructure, **CI/CD**, monitoring, secrets management, **CIS hardening**, DAST, and cost optimization for a production SaaS platform.
 
-- ☁️ Focused on **AWS** cloud infrastructure, automation, and DevOps
-- 🌐 Building **Web Applications** with Python, React, Javascript and more
-- 🔐 Practicing **ethical hacking** and studying cybersecurity best practices
-- 🖥️ Experienced with **Linux**, virtualization, and networking
-- 💡 Constantly learning modern technologies and security strategies!
+- ☁️ Building and running infrastructure on **Azure** and **AWS**
+- ⚙️ **Jenkins** CI/CD pipelines with Azure Container Registry
+- 🔐 Secrets management, CIS-based hardening, and DAST (OWASP ZAP)
+- 📈 Log Analytics monitoring, alerting, and VM health runbooks
+- 💾 PostgreSQL backup and DR pipelines to Azure Blob and AWS S3
+- 🖥️ Hands-on with **Linux**, Docker, NGINX, and networking
 
 ---
 
@@ -45,9 +48,37 @@ I'm a final-year **Computer Science Engineering** student exploring the intersec
 
 ### ☁️ Cloud Platforms
 <p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
   <img src="https://img.shields.io/badge/Microsoft_Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
   <img src="https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
+</p>
+
+### 🛠️ DevOps & Infrastructure
+<p>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" />
+  <img src="https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</p>
+
+### 🐧 OS & Databases
+<p>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
+</p>
+
+### 🔐 Security & Monitoring
+<p>
+  <img src="https://img.shields.io/badge/CIS_Hardening-FF6B6B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/OWASP_ZAP_(DAST)-00549E?style=for-the-badge&logo=owasp&logoColor=white" />
+  <img src="https://img.shields.io/badge/Azure_Key_Vault-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white" />
+  <img src="https://img.shields.io/badge/Log_Analytics-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nmap-4F5D95?style=for-the-badge" />
 </p>
 
 ### 💻 Programming / Scripting
@@ -57,37 +88,6 @@ I'm a final-year **Computer Science Engineering** student exploring the intersec
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-</p>
-
-### 🔐 Security & Networking
-<p>
-  <img src="https://img.shields.io/badge/Ethical_Hacking-6e5494?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Nmap-4F5D95?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cybersecurity-FF6B6B?style=for-the-badge&logo=security&logoColor=white" />
-</p>
-
-### 🛠️ DevOps & Tools
-<p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
-</p>
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=harshnilve28&show_icons=true&theme=radical&hide_border=true&border_radius=10&count_private=true" height="180" alt="Harsh's GitHub stats"/>
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshnilve28&layout=compact&theme=radical&hide_border=true&border_radius=10" height="180" alt="Top Languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=harshnilve28&theme=radical&hide_border=true&border_radius=10" height="180" alt="GitHub Streak"/>
 </p>
 
 ---
@@ -103,7 +103,6 @@ I'm a final-year **Computer Science Engineering** student exploring the intersec
   </a>
 </p>
 
-
 ---
 
 ### 💰 AWS Expense Tracker
@@ -115,26 +114,15 @@ I'm a final-year **Computer Science Engineering** student exploring the intersec
   </a>
 </p>
 
-
 ---
 
 ## 🎯 Currently Exploring
 - Cloud Security Automation  
-- Advanced AWS Architectures  
-- Security
-- DevOps Best Practices (Jenkins CI/CD · Kubernetes Orchestration)
-
+- Advanced Azure and AWS Architectures  
+- Infrastructure as Code (Terraform)  
+- Kubernetes Orchestration
 
 ---
-
-## 📊 Weekly Development Breakdown
-
-<!--START_SECTION:waka-->
-- AWS        4 hrs 15 mins  ████████░░░░░░░░░░░░░  35.2%
-- Python     3 hrs 30 mins  ███████░░░░░░░░░░░░░░░  29.1%
-- JavaScript 2 hrs 45 mins  █████░░░░░░░░░░░░░░░░░  22.8%
-- React      1 hr  30 mins  ███░░░░░░░░░░░░░░░░░░░  12.9%
-<!--END_SECTION:waka-->
 
 ## 🤝 Let's Connect!
 
